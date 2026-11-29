@@ -5,4 +5,3 @@
 [Требования](docs/requirements.adoc)
 [Архитектура](docs/architecture.adoc)
 [Интерфейсы](docs/interface.adoc)
-[Проверка комплекта](docs/check.adoc)
