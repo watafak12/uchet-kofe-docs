@@ -1,13 +1,30 @@
-= AsciiDoc Starter Project
+Учёт остатка кофе в офисе
 
-image:https://github.com/plain-docs/asciidoc-starter/actions/workflows/ci.yml/badge.svg[link="https://github.com/plain-docs/asciidoc-starter/actions/workflows/ci.yml", title="CI Status"]
+Назначение комплекта
 
-This is a template AsciiDoc project, providing
+Этот репозиторий содержит документацию по системе учёта остатка кофе в офисе.
+Комплект описывает требования, модель данных, интерфейс и контракт уведомлений.
+Цель — дать команде разработки и заказчику единый источник правды.
 
-- Examples of the most widely used AsciiDoc features such as code blocks, references, images, videos, and math
-- A scaleable document structure with sub-folders and files
-- Docker-compose and Makefiles that allow you to build your document by calling `make docs` from the root of this repository.
-- Continuous integration for GitHub and GitLab, continuously building HTML and PDF output documents from the root AsciiDoc file link:/document/index.adoc[document/index.adoc].
+Состав
 
-You can view the HTML https://plain-docs.github.io/asciidoc-starter/[here] and
-the PDF https://github.com/plain-docs/asciidoc-starter/blob/gh-pages/index.pdf[here].
+* `docs/requirements.adoc` — бизнес-, пользовательские, функциональные и нефункциональные требования.
+* `docs/architecture.adoc` — архитектурное решение и обоснование выбора.
+* `docs/interface.adoc` — контракт IF-01 и макет UI-01.
+* `models/er-diagram.puml` — исходник ER-диаграммы.
+* `models/interface-mockup.png` — макет экрана.
+
+ Порядок чтения
+1. Начните с `docs/requirements.adoc`, чтобы понять цели и ограничения.
+2. Затем `docs/architecture.adoc` — почему выбрано именно такое решение.
+3. После этого `docs/interface.adoc` — как система общается с пользователем и внешними каналами.
+4. Модели в `models/` служат иллюстрацией к тексту.
+
+== Сборка
+
+Для сборки документации используется Asciidoctor. Команда:
+
+[source,bash]
+asciidoctor -D build docs/*.adoc
+
+Результат появится в каталоге `build/`.
